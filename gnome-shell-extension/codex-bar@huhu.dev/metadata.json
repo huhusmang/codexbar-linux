@@ -1,0 +1,7 @@
+{
+  "uuid": "codex-bar@huhu.dev",
+  "name": "Codex Bar",
+  "description": "Show normalized Codex usage in the GNOME top bar.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.codex-bar"
+}

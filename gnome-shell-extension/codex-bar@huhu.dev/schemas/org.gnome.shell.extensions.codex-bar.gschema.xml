@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.codex-bar" path="/org/gnome/shell/extensions/codex-bar/">
+    <key name="refresh-interval" type="i">
+      <default>60</default>
+      <summary>Refresh interval in seconds</summary>
+      <description>How often the indicator refreshes Codex usage.</description>
+    </key>
+  </schema>
+</schemalist>
